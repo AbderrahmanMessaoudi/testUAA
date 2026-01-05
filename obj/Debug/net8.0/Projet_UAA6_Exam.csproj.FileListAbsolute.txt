@@ -1,0 +1,15 @@
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\bin\Debug\net8.0\Projet_UAA6_Exam.exe
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\bin\Debug\net8.0\Projet_UAA6_Exam.deps.json
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\bin\Debug\net8.0\Projet_UAA6_Exam.runtimeconfig.json
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\bin\Debug\net8.0\Projet_UAA6_Exam.dll
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\bin\Debug\net8.0\Projet_UAA6_Exam.pdb
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\Projet_UAA6_Exam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\Projet_UAA6_Exam.AssemblyInfoInputs.cache
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\Projet_UAA6_Exam.AssemblyInfo.cs
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\Projet_UAA6_Exam.csproj.CoreCompileInputs.cache
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\Projet_UAA6_Exam.sourcelink.json
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\Projet_UAA6_Exam.dll
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\refint\Projet_UAA6_Exam.dll
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\Projet_UAA6_Exam.pdb
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\Projet_UAA6_Exam.genruntimeconfig.cache
+C:\Users\stgadmin\Documents\teste\BXL_Net2025__BestPracticeAndTesting_UAA6\Projet_UAA6_Exam\obj\Debug\net8.0\ref\Projet_UAA6_Exam.dll
